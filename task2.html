@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .menu {
+        margin: 50px 25px;
+
+        font-size: 10px;
+      }
+      h1 {
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Food Items</h1>
+    <div class="container">
+      <div class="menu">
+        <label for="menu"></label>
+        <select id="one" name="food" class="fastfood" onchange="myFunction()">
+          <option value="">Select</option>
+          <option value="Burger">Burger</option>
+          <option value="Munchrun">Munchrun</option>
+          <option value="Pasta">Pasta</option>
+          <option value="Sandvich">Sandvich</option>
+        </select>
+      </div>
+
+      <div class="menu">
+        <label for="menu"></label>
+        <select id="two" name="food" class="fastfood" onchange="myFunction()">
+          <option value="">Select</option>
+          <option value="Burger">Burger</option>
+          <option value="Munchrun">Munchrun</option>
+          <option value="Pasta">Pasta</option>
+          <option value="Sandvich">Sandvich</option>
+        </select>
+      </div>
+
+      <div class="menu">
+        <label for="menu"></label>
+        <select id="three" name="food" class="fastfood" onchange="myFunction()">
+          <option value="">Select</option>
+          <option value="Burger">Burger</option>
+          <option value="Munchrun">Munchrun</option>
+          <option value="Pasta">Pasta</option>
+          <option value="Sandvich">Sandvich</option>
+        </select>
+      </div>
+
+      <div class="menu">
+        <label for="menu"></label>
+        <select id="four" name="food" class="fastfood" onchange="myFunction()">
+          <option value="">Select</option>
+          <option value="Burger">Burger</option>
+          <option value="Munchrun">Munchrun</option>
+          <option value="Pasta">Pasta</option>
+          <option value="Sandvich">Sandvich</option>
+        </select>
+      </div>
+    </div>
+  </body>
+
+  <script>
+    function myFunction() {
+      const opt = [
+        document.getElementById("one"),
+        document.getElementById("two"),
+        document.getElementById("three"),
+        document.getElementById("four"),
+      ];
+
+      const selectedData = opt.map((element) => {
+        return element.value;
+      });
+      opt.forEach((ele) => {
+        const data = ele.options;
+
+        for (let i = 0; i < ele.options.length; i++) {
+          const option = ele.options[i];
+          option.disabled = false;
+
+          if (option.value === "") continue;
+
+          selectedData.forEach((selectedval) => {
+            if (option.value === selectedval) {
+              option.disabled = true;
+            }
+          });
+        }
+
+        // for (let index = 1; index < data.length; index++) {
+        //   console.log("value", data[index].value);
+        //   for (let i = 0; i < selectedData.length; i++) {
+        //     if (data[index].value == selectedData[i]) {
+        //       data[index].disabled = true;
+        //     }
+        //   }
+        // }
+      });
+    }
+  </script>
+</html>
+
+<!-- // for (let index = 0; index < data.length; index++) {
+          //   console.log("value", data[index].value);
+          //   console.log("data", selectedData[index]);
+          //   const val = data[index].value;
+          //   data[index].disabled = selectedData.includes(val);
+          // } -->

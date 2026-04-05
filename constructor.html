@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Constructor</title>
+</head>
+<body>
+  <h1>
+    Constructor
+  </h1>
+
+  <script>
+    // Super keyword is used to invoke parent class function with the help of child class object 
+    class Parent{
+      constructor(name){
+        console.log("Parent Class Constructor");
+        this.name = name;
+      }
+    }
+
+    class Child extends Parent{
+      constructor(name){
+        super(name);
+        console.log("child class Constructor");
+      }
+    }
+
+    let chill = new Child("Dhiman");
+    console.log(chill);
+  </script>
+</body>
+</html>

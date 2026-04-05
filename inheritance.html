@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inheritance</title>
+</head>
+<body>
+  <h1>Inheritence</h1>
+
+
+  <script>
+    class Person {
+      eat(){
+        console.log("eat");
+      }
+      sleep(){
+        console.log("sleep");
+      }
+    }
+    class Engineer extends Person{
+      work(){
+        console.log("working");
+      }
+    }
+
+    let eng = new Engineer();
+    eng.eat();
+    eng.sleep();
+    eng.work();
+  </script>
+</body>
+</html>

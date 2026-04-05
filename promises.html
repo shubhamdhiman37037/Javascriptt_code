@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Promises</h1>
+    <script>
+      // async function myDisplay() {
+      //   return "hello";
+      // }
+
+      // function myfun(value) {
+      //   console.log(value);
+      // }
+
+      // myDisplay().then((value) => {
+      //   console.log(value);
+      // });
+
+      // async function hy(params) {
+      //   return params;
+      // }
+
+      // hy("Dhiman").then((value) => {
+      //   console.log(value);
+      // });
+
+      // async function hello() {
+      //   let p1 = new Promise((resolve, reject) => {
+      //     resolve("hello promise is resolved");
+      //   });
+
+      //   let v1 = await p1;
+      //   console.log(v1);
+      // }
+      // hello();
+
+      // async function hello(params) {
+      //   let p1 = new Promise((resolve, reject) => {
+      //     setTimeout(() => {
+      //       resolve("hello promise is resolved", params);
+      //     }, 5000);
+      //   });
+      //   let v1 = await p1;
+      //   console.log(v1);
+      // }
+      // hello(1);
+
+      // async function hello(params) {
+      //   return params;
+      // }
+
+      // hello(2).then((value) => {
+      //   console.log(value);
+      // });
+
+      function hello() {
+        return new Promise((resolve, reject) => {
+          setTimeout(() => {
+            resolve("Promise is resolved");
+          }, 5000);
+        });
+      }
+      hello().then((value) => {
+        console.log(value);
+      });
+    </script>
+  </body>
+</html>

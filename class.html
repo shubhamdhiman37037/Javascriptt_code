@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classes</title>
+</head>
+<body>
+  <h1>class</h1>
+
+  <script>
+    // class is a template or blueprint for a object and we can create diff objects on the basis of class
+    class toyta {
+      //Constructor is a special type of function which can be automatically invoked wehen we create object the object and evry class have one default constructor
+      constructor(brand, milag){
+        console.log("constructor invoked");
+        this.brand = brand;
+        this.milag = milag;
+      }
+
+      start(name,milage){
+        console.log("start");
+        this.name = name;
+        this.milage = milage;
+        console.log(name,milage);
+      }
+      stop(){
+        console.log("stop");
+      }
+
+
+    }
+
+    let fortuner = new toyta("maruti",25);
+    console.log(fortuner);
+    // fortuner.start("alto",23);
+    fortuner.start();
+  </script>
+</body>
+</html>

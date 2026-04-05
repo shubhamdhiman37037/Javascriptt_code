@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Opps in JavaScript</title>
+</head>
+<body>
+  
+<h1>helo</h1>
+
+<script>
+  const student = {
+    name : "shubham",
+    salary: 25000,
+    content : function (){
+      console.log('function ', this.salary); //this.salary = student.sallary
+    }
+  }
+
+  const loan = {
+    tax : function (){
+      console.log("2500");
+    }
+  }
+
+  
+  console.log(student);
+  console.log(student.content());
+
+  const emp = {
+    calcTax(){
+      console.log("Tax rate is 10%");
+    }
+  }
+
+  const karan = {
+    salary : 20000
+  }
+
+  karan.__proto__ = emp;
+
+  console.log(karan.calcTax());
+
+
+
+  //prototype is a subobject inside the object with special methods and properties
+
+</script>
+
+</body>
+</html>

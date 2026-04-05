@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>
+    hello
+  </h1>
+  <script>
+    // Callback function are those function which can pass as a arguments to another function
+    function sum(a,b){
+      console.log(a+b);
+    }
+    function calcul(a,b,sumCallback){
+      sumCallback(a,b);
+    }
+
+    calcul(1,2,sum);
+  </script>
+</body>
+</html>

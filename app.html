@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1 id="head" class="hel">hello </h1>
+
+  <h2 id="header">hy Rajan</h2>
+
+  <script>
+    const div = document.querySelector("h1");
+// get attribute function return the attribute of the tag
+    const idd = div.getAttribute("id");
+    div.setAttribute("class","hello");
+    const cll = div.getAttribute("class");
+    console.log(idd);
+    console.log(cll);
+    div.style.backgroundColor = "red";
+
+    let btn = document.createElement('button');
+    console.log(btn);
+    btn.innerText = "Submit";
+    console.log(btn);
+    div.append(btn);
+
+
+
+
+    const hh = document.querySelector('#header');
+
+    hh.setAttribute('class','hy');
+    const cl = hh.getAttribute('class');
+    console.log(`here is your class ${cl}`);
+  </script>
+</body>
+</html>

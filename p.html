@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>
+    hello
+  </h1>
+  <p class="content">
+    i am backend developer
+  </p>
+</body>
+<script>
+  let hb = document.querySelector('body');
+  let newbtn = document.createElement('button');
+
+  newbtn.innerText = 'click me';
+  newbtn.style.backgroundColor = "red";
+
+  newbtn.style.color = "white";
+  console.log(newbtn);
+
+  hb.prepend(newbtn);
+  let para = document.querySelector('p');
+ 
+let pp = para.getAttribute('class');
+console.log(pp);
+// para.setAttribute("class",'contents');
+para.classList.add('contents');
+// para.classList.remove('contents');
+
+
+
+let newPara = document.createElement('p');
+
+newPara.innerHTML='<h1>hello guyss</h1>';
+
+newPara.style.backgroundColor='red';
+
+hb.prepend(newPara);
+
+newPara.setAttribute('class','hy');
+
+</script>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .container{
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      flex-direction: column;
+    }
+    .red{
+     
+      background-color: red;
+      height: 200px;
+      color: white;
+      width: 200px;
+      margin: 15px;
+      
+    }
+    .black{
+     
+      background-color: black;
+      height: 200px;
+      width: 200px;
+      color: white;
+      margin: 15px;
+      text-align: center;
+     
+    }
+    .blue{
+      
+      background-color: blue;
+      height: 200px;
+      width: 200px;
+      color: white;
+      margin: 15px;
+      text-align: center;
+      
+    }
+    .green{
+      
+      background-color: green;
+      height: 200px;
+      width: 200px;
+      color: white;
+      text-align: center;
+      margin: 15px;
+    }
+    .bttn{
+      margin: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div id="r1" class="red" ></div>
+    <div id="r2" class="black"></div>
+    <div id="r3" class="blue" ></div>
+    <div id='r4' class="green"></div>
+
+    <div class="bttn">
+      <button onclick="preFunction()">Previous</button>
+      <button onclick="nextFunction()">Next</button>
+    </div>
+  </div>
+</body>
+
+<script>
+function preFunction(){
+  console.log('clicked previous');
+  let b1 = document.querySelector('.red');
+  let b2 = document.querySelector('.black');
+  let b3 = document.querySelector('.blue');
+  let b4 = document.querySelector('.green');
+// console.log(b1);
+  if(b1){
+    b1.classList.remove("red");
+    b1.classList.add("black");
+  }
+
+  if(b2){
+    b2.classList.remove("black");
+    b2.classList.add("blue");
+  }
+  
+   if(b3){
+    b3.classList.remove("blue");
+    b3.classList.add("green");
+  }
+   if(b4){
+    b4.classList.remove("green");
+    b4.classList.add("red");
+  }
+}
+
+function nextFunction(){
+  console.log('clicked next');
+  let b1 = document.querySelector('.red');
+  let b2 = document.querySelector('.black');
+  let b3 = document.querySelector('.blue');
+  let b4 = document.querySelector('.green');
+
+   if(b1){
+    b1.classList.remove("red");
+    b1.classList.add("green");
+  }
+
+  if(b2){
+    b2.classList.remove("black");
+    b2.classList.add("red");
+  }
+  
+   if(b3){
+    b3.classList.remove("blue");
+    b3.classList.add("black");
+  }
+   if(b4){
+    b4.classList.remove("green");
+    b4.classList.add("blue");
+  }
+}
+
+
+</script>
+</html>

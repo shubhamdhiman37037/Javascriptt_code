@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1 id="heading">
+    hello
+  </h1>
+
+  <h2 class="head">
+    hello guys
+  </h2>
+
+  <script>
+    let num = prompt("enter your number");
+    if(num%5==0){
+      console.log("Number is divisble by five");
+    }else{
+      console.log("its not divisble by five");
+    }
+
+    let str = "ApnaCollege";
+    // This loop is used for array and string
+    for(let i of str){
+      console.log(i);
+    }
+
+
+    //for in loop is used for objects and array
+    let numb = {
+      name : "Dhiman",
+      Rollno : 123
+    }
+
+    // numb.name = "Rajan";
+    // console.log(`here is  your name ${numb['name']}`);
+    for(let key in numb){
+      console.log(key,numb[key]);
+    }
+
+    //Template literals
+
+    console.log(`hello ${numb["name"]}`);
+    // window object is a browser object and it is a global object and its contain properties and method
+    // console.log(window);
+    // document.getElementById("heading").innerText="guys";
+
+    let head = document.getElementById("heading");
+    console.log(head);
+    
+
+    let heads = document.getElementsByClassName("head");
+    console.log(heads);
+
+    document.querySelector('#heading');
+    let h = document.querySelectorAll(".head");
+    // h.innerHtml = "<h1>hy</h1>";
+    // console.log(h);
+  </script>
+</body>
+</html>
